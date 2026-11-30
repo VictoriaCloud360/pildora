@@ -1,0 +1,61 @@
+{
+  "series": "ISIV · MARKETING",
+  "footer": "ISIV · EDUCACIÓN A DISTANCIA",
+  "colors": {
+    "bg": "#0C3C60",
+    "accent": "#DADBE6",
+    "muted": "#738CA3",
+    "text": "#FFFFFF"
+  },
+  "fonts": {
+    "display": "Montserrat-ExtraBold.ttf",
+    "label": "Montserrat-SemiBold.ttf",
+    "body": "OpenSans-Regular.ttf"
+  },
+  "fonts_dir": [
+    "brand/fonts",
+    "C:/Windows/Fonts",
+    "/Library/Fonts",
+    "/usr/share/fonts/truetype/open-sans"
+  ],
+  "social": {
+    "ig_tiktok": "@isivdistancia",
+    "youtube": "@isivead"
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "lufs": -14,
+    "tp": -1.5,
+    "max_seconds": 60,
+    "platforms": ["reels", "tiktok", "shorts"]
+  },
+  "plates": {
+    "hook_seconds": 2.4,
+    "card_seconds": 3.8
+  },
+  "defaults": {
+    "numero": "PÍLDORA",
+    "bajada": "Una idea que se entiende en un minuto.",
+    "subtitulo": "Marketing · Unidad 1",
+    "hook_kicker": "PÍLDORA · MARKETING",
+    "hook_sub": "Una idea, un minuto."
+  },
+  "cards": [
+    {
+      "kicker": "PREGUNTA",
+      "head": ["TE LEO EN", "LOS COMENTARIOS"],
+      "sub": ["Respondé con una palabra."]
+    },
+    {
+      "kicker": "SEGUINOS",
+      "head": ["MÁS PÍLDORAS", "CADA SEMANA"],
+      "sub": ["{ig_tiktok} · IG y TikTok", "{youtube} · YouTube"]
+    },
+    {
+      "kicker": "COMPARTILO",
+      "head": ["PASÁSELO", "A ALGUIEN"],
+      "sub": ["Que también le sirve."]
+    }
+  ]
+}

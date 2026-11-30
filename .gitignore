@@ -1,0 +1,22 @@
+# salidas y material
+salida/
+out/
+*.mp4
+*.webm
+*.mov
+*.wav
+
+# motor clonado y tipografías descargadas
+vendor/
+brand/fonts/*.ttf
+brand/fonts/*.otf
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# sistema
+.DS_Store
+Thumbs.db

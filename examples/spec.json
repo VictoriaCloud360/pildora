@@ -1,0 +1,19 @@
+{
+  "id": "01",
+  "numero": "PÍLDORA 01",
+  "serie": "ISIV · MARKETING",
+  "titulo": ["NECESIDAD,", "DESEO", "Y DEMANDA"],
+  "bajada": "La diferencia que casi nadie explica.",
+  "subtitulo": "Marketing · Unidad 1",
+  "hook_kicker": "PÍLDORA 01 · MARKETING",
+  "hook_titulo": ["NECESIDAD,", "DESEO", "Y DEMANDA"],
+  "hook_sub": ["No son lo mismo. Y cambia", "todo lo que hacés para vender."],
+  "cards": [
+    { "kicker": "PREGUNTA", "head": ["TE LEO EN", "LOS COMENTARIOS"], "sub": ["¿Es necesidad o deseo?", "Respondé con una palabra."] },
+    { "kicker": "SEGUINOS", "head": ["MÁS PÍLDORAS", "CADA SEMANA"], "sub": ["@tu-cuenta · IG y TikTok", "@tu-canal · YouTube"] },
+    { "kicker": "COMPARTILO", "head": ["PASÁSELO", "A ALGUIEN"], "sub": ["Que también estudia marketing", "o quiere entender por qué compra."] }
+  ],
+  "fuente": "00_fuente/clase.webm",
+  "inicio": 99.2,
+  "fin": 134.0
+}
