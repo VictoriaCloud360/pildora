@@ -81,6 +81,17 @@ LISTO
 
 Si algo dice `FALTA`, el mensaje dice exactamente qué hacer. Nada más.
 
+### 3-bis. Transcripción local (opcional, para videos sin subtítulos)
+
+Si el material no es de YouTube (una mesa, una defensa, un Zoom), hace falta transcribir:
+
+```bash
+uv venv tools/asr --python 3.12
+uv pip install --python tools/asr/Scripts/python.exe faster-whisper "av>=14" "huggingface_hub<2"
+```
+
+En macOS/Linux el intérprete es `tools/asr/bin/python`. El modelo se baja solo la primera vez. El procedimiento completo está en [TESTIMONIOS.md](TESTIMONIOS.md).
+
 ---
 
 ## 4. Poner tu marca (dos minutos, opcional)

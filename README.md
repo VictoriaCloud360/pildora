@@ -137,9 +137,19 @@ Paleta, tipografías, handles y tiempos de las placas. Cambiás cuatro valores y
 
 ---
 
+## Testimonios (segundo formato)
+
+El mismo motor sirve para sacar **testimonios** de una mesa, una defensa de proyecto o una entrevista: 20–40 segundos, con la voz de una persona real, subtítulos quemados y una placa con su nombre y carrera.
+
+La diferencia está en el criterio: no se busca "una idea que abre y cierra", se busca a alguien contando un antes y un después concreto — y se descartan las frases que restan ("no me siento capaz", "no sé si sirvo"), porque en 20 segundos se leen como "no aprendí".
+
+Requiere transcripción local (`faster-whisper`) y cortes en varios segmentos (jump cuts). El procedimiento completo, con las reglas de corte y el checklist, está en **[docs/TESTIMONIOS.md](docs/TESTIMONIOS.md)**. Las herramientas viven en `tools/`: `asr.py`, `scan.py` y `srt_segments.py`.
+
+---
+
 ## Qué **no** hace (todavía)
 
-- **No transcribe audio propio.** Usa los subtítulos que ya existen (YouTube). Para grabaciones sin subtítulos hace falta ASR local; está previsto, no incluido.
+- **No transcribe solo.** Para videos de YouTube usa los subtítulos que ya existen; para grabaciones propias hay ASR local opcional (ver `docs/TESTIMONIOS.md`), que hay que instalar aparte.
 - **No publica.** Entrega archivos validados; subirlos a las redes es otro paso.
 - **No decide por vos en temas de criterio.** La selección automática es una heurística: ordena candidatos y explica el puntaje, pero un tramo se aprueba mirando.
 - **No hace seguimiento de sujeto** para el recorte: usa tarjeta sobre fondo de marca justamente para no perder el 68 % del cuadro.

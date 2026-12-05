@@ -33,6 +33,21 @@
 El tope de duración se calcula así: `max_seconds − (gancho + placas × 3,8 s)`.
 Con 60 s de tope, el contenido puede durar como máximo 46 s.
 
+## Cortes en varios segmentos (testimonios)
+
+Cuando hay que saltear una frase en el medio (por ejemplo, una muestra de inseguridad
+que no conviene publicar), `cut.py` acepta una lista:
+
+```bash
+python $S/cut.py fuente.mp4 \
+  --segments "3781.90-3785.75,3789.75-3798.05,3802.60-3808.20" \
+  --accurate -o clip.mp4
+```
+
+Los subtítulos se recalculan para el nuevo timeline con `tools/srt_segments.py`.
+El procedimiento completo, con las reglas de corte y el checklist, está en
+[TESTIMONIOS.md](TESTIMONIOS.md).
+
 ## Re-ejecutar sin volver a descargar
 
 El `spec.json` que queda en la carpeta de salida es todo lo que hace falta:
