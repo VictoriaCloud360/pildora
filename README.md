@@ -7,6 +7,8 @@
 `pildora` toma una URL (YouTube, o un archivo local), se queda con un tramo que abre y cierra una idea, lo reencuadra a 9:16, le arma placas con tu identidad visual, le pone sonido de cierre y valida el archivo contra las especificaciones de Reels, TikTok y Shorts.
 
 > **¿Primera vez?** Guía paso a paso, con los errores frecuentes: [docs/EMPEZAR.md](docs/EMPEZAR.md)
+>
+> **¿Llevarlo a otro equipo?** Versiones fijas, pack de configuración y verificación: [docs/LLEVAR-A-OTRO-EQUIPO.md](docs/LLEVAR-A-OTRO-EQUIPO.md)
 
 No usa nube ni API keys de video. Todo corre en tu máquina.
 

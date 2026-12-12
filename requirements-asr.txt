@@ -1,0 +1,17 @@
+# Entorno de transcripción local (faster-whisper), probado en Windows x64.
+# Instalar en un venv aparte, no en el Python del sistema:
+#   uv venv tools/asr --python 3.12
+#   uv pip install --python tools/asr/Scripts/python.exe -r requirements-asr.txt
+#
+# Las tres restricciones que costaron tiempo:
+#   av>=14                 faster-whisper 1.2.x llama av.open(..., metadata_errors=...) y av 12/13 no lo acepta.
+#   huggingface_hub<2      2.x rompe la descarga del modelo con TypeError en open().
+#   numpy                  lo usamos para leer el WAV con la librería estándar y no depender de PyAV.
+
+faster-whisper==1.2.1
+ctranslate2==4.9.1
+av==19.0.2
+tokenizers==0.23.3
+huggingface_hub==1.33.0
+numpy==2.5.5
+onnxruntime==1.32.0

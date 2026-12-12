@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pildora"
-version = "0.2.0"
+version = "0.3.0"
 description = "De un video de 10 minutos a una píldora vertical de 60 segundos, con tu marca."
 readme = "README.md"
 license = { text = "MIT" }
